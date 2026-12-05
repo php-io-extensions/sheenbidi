@@ -1,0 +1,93 @@
+{
+  "symbols": {},
+  "glue": {
+    "SBAlgorithmRef": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    },
+    "SBParagraphRef": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    },
+    "SBLineRef": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    },
+    "SBScriptLocatorRef": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    },
+    "SBMirrorLocatorRef": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    },
+    "SBRun": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    },
+    "SBScriptAgent": {
+      "methods": [
+        "pointer",
+        "fromPointer"
+      ]
+    }  },
+  "helpers": {
+    "marshal": [
+      "phpsb_live_ptr",
+      "phpsb_sequence_in",
+      "phpsb_units"
+    ],
+    "translate": []
+  },
+  "sites": {
+    "sheenbidi-null-handle": {
+      "kind": "refusal",
+      "outcome": 1,
+      "probe": "tests/Probes/NullHandleTest.php"
+    },
+    "sheenbidi-sequence-length": {
+      "kind": "refusal",
+      "outcome": 1,
+      "probe": "tests/Probes/SequenceLengthTest.php"
+    },
+    "sheenbidi-buffer-length": {
+      "kind": "refusal",
+      "outcome": 1,
+      "probe": "tests/Probes/BufferLengthTest.php"
+    },
+    "sheenbidi-null-record": {
+      "kind": "refusal",
+      "outcome": 1,
+      "probe": "tests/Probes/NullRecordTest.php"
+    }
+  },
+  "typemap": {
+    "SBBidiType*": [
+      "int"
+    ],
+    "SBLevel*": [
+      "int"
+    ],
+    "SBRun*": [
+      "int"
+    ],
+    "SBScriptAgent*": [
+      "int"
+    ],
+    "SBMirrorAgent*": [
+      "int"
+    ]
+  }
+}

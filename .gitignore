@@ -39,4 +39,7 @@
 *.lo
 *.o
 
+# Angel's upstream PR notes for SheenBidi's line levels over UTF-8: not committed
+/UPSTREAM-PR.md
+
 .DS_Store

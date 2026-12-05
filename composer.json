@@ -1,0 +1,70 @@
+{
+    "name": "php-io-extensions/sheenbidi",
+    "type": "php-ext",
+    "description": "1:1 PHP bindings of SheenBidi: the Unicode Bidirectional Algorithm, paragraph levels, line runs in visual order, script runs and mirrored characters",
+    "keywords": [
+        "sheenbidi",
+        "bidi",
+        "unicode",
+        "text",
+        "php-ext"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Project Saturn Studios, LLC",
+            "email": "info@projectsaturnstudios.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.4"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0",
+        "ext-posi": "*"
+    },
+    "suggest": {
+        "ext-posi": "Only for the test suite: it reads the levels, runs and agents SheenBidi lends. The package itself does not use it."
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.11.x-dev"
+        },
+        "venusian": {
+            "system": {
+                "apt": {
+                    "depends": [
+                        "libsheenbidi3"
+                    ]
+                },
+                "brew": {
+                    "build": [
+                        "sheenbidi"
+                    ]
+                }
+            }
+        }
+    },
+    "php-ext": {
+        "extension-name": "sheenbidi",
+        "priority": 30,
+        "support-zts": true,
+        "support-nts": true,
+        "os-families": [
+            "linux",
+            "darwin"
+        ],
+        "configure-options": [
+            {
+                "name": "enable-sheenbidi",
+                "description": "Enable the sheenbidi extension",
+                "needs-value": false
+            }
+        ]
+    }
+}
